@@ -1,0 +1,14 @@
+D:\evolve\check_model\CheckModelApp\bin\Debug\net10.0\CheckModelApp.exe
+D:\evolve\check_model\CheckModelApp\bin\Debug\net10.0\CheckModelApp.deps.json
+D:\evolve\check_model\CheckModelApp\bin\Debug\net10.0\CheckModelApp.runtimeconfig.json
+D:\evolve\check_model\CheckModelApp\bin\Debug\net10.0\CheckModelApp.dll
+D:\evolve\check_model\CheckModelApp\bin\Debug\net10.0\CheckModelApp.pdb
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\CheckModelApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\CheckModelApp.AssemblyInfoInputs.cache
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\CheckModelApp.AssemblyInfo.cs
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\CheckModelApp.csproj.CoreCompileInputs.cache
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\CheckModelApp.dll
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\refint\CheckModelApp.dll
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\CheckModelApp.pdb
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\CheckModelApp.genruntimeconfig.cache
+D:\evolve\check_model\CheckModelApp\obj\Debug\net10.0\ref\CheckModelApp.dll

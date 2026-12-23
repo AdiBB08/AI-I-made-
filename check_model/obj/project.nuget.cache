@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "7xeONuhSB90=",
+  "success": true,
+  "projectFilePath": "D:\\evolve\\check_model\\check_model.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\adiw5\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Runtime.CompilerServices.Unsafe will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
+      "projectPath": "D:\\evolve\\check_model\\check_model.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\evolve\\check_model\\check_model.csproj",
+      "libraryId": "System.Runtime.CompilerServices.Unsafe",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
