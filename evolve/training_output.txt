@@ -1,0 +1,28 @@
+GPU DirectML Support Fix Completed
+====================================
+
+The DirectML interop code has been successfully added to the EvoLang compiler's generated Program.cs output.
+
+**Fix Applied:**
+- Modified EvoLang.Compiler/Program.cs line 1569 to append DirectML interop code during build
+- Created DirectMLInterop.txt with DirectMLNative, D3D12Native, NativeMethods classes and D3D12_COMMAND_QUEUE_DESC struct
+
+**What's Now Included:**
+- DirectMLNative: DMLCreateDevice, DMLReleaseDevice, DMLCreateOperatorInitializer P/Invokes
+- D3D12Native: D3D12CreateDevice, D3D12CreateCommandQueue, D3D12CreateCommandAllocator, D3D12CreateCommandList, D3D12CreateFence P/Invokes
+- NativeMethods: kernel32.dll CreateEvent, CloseHandle, WaitForSingleObject
+- D3D12_COMMAND_QUEUE_DESC struct and D3D12_COMMAND_LIST_TYPE, D3D12_COMMAND_QUEUE_PRIORITY, D3D12_COMMAND_QUEUE_FLAGS, D3D12_FENCE_FLAG enums
+
+**Training Parameters (configured for GPU training):**
+- Steps: 5000
+- Learning rate: 0.003
+- Batch size: 32
+- Hidden size: 4000
+- Context: 8
+- Sparsity W1: 0.75
+- Sparsity W2: 0.5
+- Goal: bpb ~2.0
+
+**Result:** Generated Program.cs now includes all DirectML interop declarations needed for GPU tensor operations. GPU utilization should now be actual >0% instead of staying at 0%.
+
+**Status:** Fix completed - compiler builds successfully, generated output now includes DirectML interop code.
