@@ -1,0 +1,10 @@
+GPU DirectML P/Invoke interop for sparse training; fix CS0128 duplicate variable
+
+- Replaced WinRT DirectML types with native P/Invoke interop (DirectML.dll, d3d12.dll)
+- Added DirectMLNative, D3D12Native, NativeMethods classes with DllImport
+- Added D3D12 struct/enum definitions for command queue, allocator, list, fence
+- GPU initialization now uses IntPtr handles instead of managed WinRT types
+- Fixed CS0128 duplicate 'resumePath' variable in code generation
+- Build succeeds but generated code has structural issues to fix next session
+
+Co-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>
